@@ -10,10 +10,10 @@ public class RESTDemo : MonoBehaviour {
 
 	// Use this for initialization
 	void Start () {
-		StartCoroutine( Get(GetCompleted) );
+		StartCoroutine( SayHello(SayHelloCompleted) );
 	}
 
-	private IEnumerator Get(Action<IRestResponse<string>> callback = null) {
+	private IEnumerator SayHello(Action<IRestResponse<string>> callback = null) {
 		RestRequest request = new RestRequest("https://***.azurewebsites.net/api/hello", Method.POST);
 		request.AddHeader("Content-Type", "application/json");
 		request.AddQueryParam("code", "***");
@@ -22,7 +22,7 @@ public class RESTDemo : MonoBehaviour {
 		request.GetText(callback);
 	}
 
-	private void GetCompleted(IRestResponse<string> response) {
+	private void SayHelloCompleted(IRestResponse<string> response) {
 		if (response.IsError) {
 			Debug.LogError("Request error:" + response.StatusCode);
 			return;
