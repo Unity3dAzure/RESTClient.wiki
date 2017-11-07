@@ -4,8 +4,8 @@ RESTClient for Unity samples:
 
 ## How to use RESTClient to make client for a REST API
 Check out samples:
-[Azure App Services for Unity](https://github.com/Unity3dAzure/AppServices)
-[Azure Storage Services for Unity](https://github.com/Unity3dAzure/StorageServices)
+* [Azure App Services for Unity](https://github.com/Unity3dAzure/AppServices)  
+* [Azure Storage Services for Unity](https://github.com/Unity3dAzure/StorageServices)  
 
 ## How App Services for Unity uses RESTClient
 The App Service client uses [ZumoClient](https://github.com/Unity3dAzure/AppServices/blob/master/ZumoClient.cs) -
